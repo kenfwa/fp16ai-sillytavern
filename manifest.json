@@ -1,0 +1,18 @@
+{
+  "display_name": "fp16ai Provider (WUXIAN AI)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "fp16ai",
+  "version": "0.1.0",
+  "homePage": "https://www.fp16ai.com/",
+  "auto_update": false,
+  "hooks": {
+    "activate": "onActivate",
+    "enable": "onActivate",
+    "disable": "onDisable",
+    "delete": "onDisable",
+    "clean": "onDisable"
+  }
+}
